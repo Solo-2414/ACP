@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %} {{ action }} {% endblock %}
+{% block content %}
+<h1>{{ action }} Record</h1> 
+<form action="" method="post">
+    {{ form. hidden_tag() }}
+</form>
+
+{% endblock %}
